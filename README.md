@@ -1,6 +1,6 @@
 # whoami 
 
-Canadian tech analyst studying cybersecurity on the side | Currently silver league on THM https://tryhackme.com/p/pawd 
+Canadian tech analyst studying cybersecurity on the side | Currently silver league on ![THM](https://tryhackme.com/p/pawd) 
 
 I enjoy networking, microcontrollers, wardriving, music production and anime.
 
