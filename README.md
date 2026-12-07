@@ -1,12 +1,13 @@
 # whoami 
 
 Tech analyst studying cybersecurity on the side | Currently silver league on THM https://tryhackme.com/p/pawd 
+
 I enjoy networking, microcontrollers, wardriving, music production and anime.
 
 Conferences Attended:
 Hackfest QC City - 2026
 Bsides Ottawa - 2026
 
-I enjoy networking, feel free to contact me: caterpy-mail@proton.me  
+If you have a question or want to connect, feel free to contact me: caterpy-mail@proton.me  
 
 
