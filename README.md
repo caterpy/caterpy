@@ -5,8 +5,8 @@ Tech analyst studying cybersecurity on the side | Currently silver league on THM
 I enjoy networking, microcontrollers, wardriving, music production and anime.
 
 Conferences Attended:
-Hackfest QC City - 2026
-Bsides Ottawa - 2026
+--Hackfest QC City - 2026
+--Bsides Ottawa - 2026
 
 If you have a question or want to connect, feel free to contact me: caterpy-mail@proton.me  
 
