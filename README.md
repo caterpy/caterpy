@@ -1,4 +1,4 @@
-# Hello 
+# whoami 
 
 I am a tech analyst studying cybersec. 
 
